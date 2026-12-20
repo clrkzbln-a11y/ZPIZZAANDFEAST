@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order - CZ PIZZA AND FEAST</title>
+  <link rel="stylesheet" href="zpizzastyle.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <a href="index.html">
+          <img src="logo.png" alt="CZ Pizza Logo">
+        </a>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="stores.html">Stores</a>
+        <a href="about.html">About</a>
+        <a href="history.html">History</a>
+      </nav>
+      <div class="order-btn"><a href="order.html" class="btn order">Order Now</a></div>
+    </div>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  </header>
+
+  
+    <section class="order-section">
+        <h1>Place Your Order</h1>
+
+<h2>Margherita Cheezy Overload</h2>
+
+        <!-- Product photo -->
+  <img src="mergharita pizza.jpg" alt="Margherita Pizza" width="200">
+
+<main class="container text-center">
+  <h2 class="text-danger">Margherita Pizza</h2>
+
+  <!-- Quantity stepper -->
+  <div class="qty-stepper">
+    <button onclick="decreaseQty()">-</button>
+    <span id="qty">1</span>
+    <button onclick="increaseQty()">+</button>
+  </div>
+
+  <!-- Add to Cart -->
+  <button class="btn btn-warning" onclick="addToCart()">Add to Cart</button>
+</main>
+
+<script>
+  let qty = 1;
+  function increaseQty() {
+    qty++;
+    document.getElementById("qty").textContent = qty;
+  }
+  function decreaseQty() {
+    if (qty > 1) {
+      qty--;
+      document.getElementById("qty").textContent = qty;
+    }
+  }
+
+  function addToCart() {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    cart.push({ product: "Margherita Pizza", quantity: qty });
+    localStorage.setItem("cart", JSON.stringify(cart));
+    window.location.href = "cart.html"; // pupunta sa cart page
+  }
+</script>

@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order - CZ PIZZA AND FEAST</title>
+  <link rel="stylesheet" href="zpizzastyle.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+  <!-- Header -->
+      <header>
+    <div class="header-container">
+      <div class="logo"><img src="logo.png" alt="CZ Pizza Logo"></div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="stores.html">Stores</a>
+        <a href="about.html">About</a>
+        <a href="history.html">History</a>
+      </nav>
+      <div class="order-btn"><a href="order.html" class="btn order">Order Now</a></div>
+    </div>
+  </header>
+
+  <!-- Order Section with Background Photo -->
+  <section class="order-section" style="background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('ORDER NOW.jpg') center/cover no-repeat fixed;">
+    <h1>Place Your Order</h1>
+    <p class="order-description">
+  Choose from our signature flavors and categories. Each item is freshly prepared and ready to serve — just tap the button below to add it to your order.
+</p>
+
+    <!-- Pizza -->
+    <h2 class="category-title">Pizza</h2>
+    <div class="category-grid">
+      <div class="category-card bordered">
+        <img src="PIZZAS FODLERS/mergharita pizza.jpg" alt="Margherita">
+        <h3>Margherita Cheezy Overload</h3>
+        <button class="order-btn-item" onclick="addToCart('Margherita Cheezy Overload')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PIZZAS FODLERS/hawaiian pizza.jpg" alt="Hawaiian">
+        <h3>Hawaiian Pizza</h3>
+        <button class="order-btn-item" onclick="addToCart('Hawaiian Pizza')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PIZZAS FODLERS/meat lovers.jpg" alt="Meat Lovers">
+        <h3>Meat Lovers</h3>
+        <button class="order-btn-item" onclick="addToCart('Meat Lovers')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PIZZAS FODLERS/veggie supreme pizza.jpg" alt="Veggie Supreme">
+        <h3>Veggie Supreme</h3>
+        <button class="order-btn-item" onclick="addToCart('Veggie Supreme')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PIZZAS FODLERS/bbq chicken pizza.jpg" alt="BBQ Chicken">
+        <h3>BBQ Chicken</h3>
+        <button class="order-btn-item" onclick="addToCart('BBQ Chicken')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PIZZAS FODLERS/seafood pizza.jpg" alt="Seafood">
+        <h3>Seafood Pizza</h3>
+        <button class="order-btn-item" onclick="addToCart('Seafood Pizza')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PIZZAS FODLERS/white sauce pizza.jpg" alt="White Sauce">
+        <h3>White Sauce Pizza</h3>
+        <button class="order-btn-item" onclick="addToCart('White Sauce Pizza')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PIZZAS FODLERS/spiciy jalapeno.jpg" alt="Spicy Jalapeño">
+        <h3>Spicy Jalapeño</h3>
+        <button class="order-btn-item" onclick="addToCart('Spicy Jalapeño')">Order</button>
+      </div>
+    </div>
+
+    <!-- Burgers -->
+    <h2>Burgers</h2>
+    <div class="category-grid">
+      <div class="category-card bordered">
+        <img src="BURGERS/spicy jalapeno burger.jpg" alt="Spicy Jalapeño Burger">
+        <h3>Spicy Jalapeño Burger</h3>
+        <button class="order-btn-item" onclick="addToCart('Spicy Jalapeño Burger')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="BURGERS/veggie burger.jpg" alt="Veggie Burger">
+        <h3>Veggie Burger</h3>
+        <button class="order-btn-item" onclick="addToCart('Veggie Burger')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="BURGERS/chicken burger.jpg" alt="Chicken Burger">
+        <h3>Chicken Burger</h3>
+        <button class="order-btn-item" onclick="addToCart('Chicken Burger')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="BURGERS/bbq burger.jpg" alt="BBQ Burger">
+        <h3>BBQ Burger</h3>
+        <button class="order-btn-item" onclick="addToCart('BBQ Burger')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="BURGERS/mushroom swiss burger.jpg" alt="Mushroom Swiss Burger">
+        <h3>Mushroom Swiss Burger</h3>
+        <button class="order-btn-item" onclick="addToCart('Mushroom Swiss Burger')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="BURGERS/bacon burger.jpg" alt="Bacon Burger">
+        <h3>Bacon Burger</h3>
+        <button class="order-btn-item" onclick="addToCart('Bacon Burger')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="BURGERS/double cheese burger.jpg" alt="Double Cheese Burger">
+        <h3>Double Cheese Burger</h3>
+        <button class="order-btn-item" onclick="addToCart('Double Cheese Burger')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="BURGERS/classic beef burger.jpg" alt="Classic Beef Burger">
+        <h3>Classic Beef Burger</h3>
+        <button class="order-btn-item" onclick="addToCart('Classic Beef Burger')">Order</button>
+      </div>
+    </div>
+
+    <!-- Pastries -->
+    <h2>Pastries</h2>
+    <div class="category-grid">
+      <div class="category-card bordered">
+        <img src="PASTRIES/CROISSANT.jpg" alt="Croissant">
+        <h3>Croissant</h3>
+        <button class="order-btn-item" onclick="addToCart('Croissant')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PASTRIES/CINAMMON ROLL.jpg" alt="Cinnamon Roll">
+        <h3>Cinammon Roll</h3>
+        <button class="order-btn-item" onclick="addToCart('Cinammon')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PASTRIES/STRUDEL.jpg" alt="Muffin">
+        <h3>Muffin</h3>
+        <button class="order-btn-item" onclick="addToCart('Strudel')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PASTRIES/DANISH.jpg" alt="Danish">
+        <h3>Danish</h3>
+        <button class="order-btn-item" onclick="addToCart('Danish')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PASTRIES/ECLAIR.jpg" alt="Eclair">
+        <h3>Eclair</h3>
+        <button class="order-btn-item" onclick="addToCart('Eclair')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PASTRIES/CREAM PUFF.jpg" alt="Cream Puff">
+        <h3>Cream Puff</h3>
+        <button class="order-btn-item" onclick="addToCart('Cream Puff')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PASTRIES/APPLE TURNOVER.jpg" alt="Apple Turnover">
+        <h3>APPLE TURNOVER</h3>
+        <button class="order-btn-item" onclick="addToCart('Apple Turnover')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="PASTRIES/MACARONS.jpg" alt="Macarons">
+        <h3>MACARONS</h3>
+        <button class="order-btn-item" onclick="addToCart('Macarons')">Order</button>
+      </div>
+    </div>
+
+    <!-- Cakes -->
+    <h2>Cakes</h2>
+    <div class="category-grid">
+      <div class="category-card bordered">
+        <img src="CAKES/chocolate cake.jpg" alt="Chocolate Cake">
+        <h3>Chocolate Cake</h3>
+        <button class="order-btn-item" onclick="addToCart('Chocolate Cake')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="CAKES/red velvet cake.webp" alt="Red Velvet Cake">
+        <h3>Red Velvet Cake</h3>
+        <button class="order-btn-item" onclick="addToCart('Red Velvet Cake')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="CAKES/cheese cake.jpg" alt="Cheese Cake">
+        <h3>Cheese Cake</h3>
+        <button class="order-btn-item" onclick="addToCart('Cheese Cake')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="CAKES/carrot cake.jpg" alt="Carrot Cake">
+        <h3>Carrot Cake</h3>
+        <button class="order-btn-item" onclick="addToCart('Carrot Cake')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="CAKES/black forest cake.jpg" alt="Black Forest Cake">
+        <h3>Black Forest Cake</h3>
+        <button class="order-btn-item" onclick="addToCart('Black Forest Cake')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="CAKES/mocha cake.jpg" alt="Mocha Cake">
+        <h3>Mocha Cake</h3>
+        <button class="order-btn-item" onclick="addToCart('Mocha Cake')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="CAKES/ube cake.jpg" alt="Ube Cake">
+        <h3>Ube Cake</h3>
+        <button class="order-btn-item" onclick="addToCart('Ube Cake')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="CAKES/mango cake.jpg" alt="Mango Cake">
+        <h3>Mango Cake</h3>
+        <button class="order-btn-item" onclick="addToCart('Mango Cake')">Order</button>
+      </div>
+    </div>
+
+    <!-- Drinks -->
+    <h2>Drinks</h2>
+    <h3>Softdrinks</h3>
+    <div class="category-grid">
+      <div class="category-card bordered">
+        <img src="DRINKS/SOFTDRINKS/coke.jpg" alt="Coke">
+        <h3>Coke</h3>
+        <button class="order-btn-item" onclick="addToCart('Coke')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="DRINKS/SOFTDRINKS/rootbeer.webp" alt="Root Beer">
+        <h3>Root Beer</h3>
+        <button class="order-btn-item" onclick="addToCart('Root Beer')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="DRINKS/SOFTDRINKS/sprite drinks.jpg" alt="Sprite">
+        <h3>Sprite</h3>
+        <button class="order-btn-item" onclick="addToCart('Sprite')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="DRINKS/SOFTDRINKS/royal drinks.jpg" alt="Royal">
+        <h3>Royal</h3>
+        <button class="order-btn-item" onclick="addToCart('Royal')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="DRINKS/SOFTDRINKS/rc cola.webp" alt="RC Cola">
+        <h3>RC Cola</h3>
+        <button class="order-btn-item" onclick="addToCart('RC Cola')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="DRINKS/SOFTDRINKS/pepsi.jpg" alt="Pepsi">
+        <h3>Pepsi</h3>
+        <button class="order-btn-item" onclick="addToCart('Pepsi')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="DRINKS/SOFTDRINKS/mountain dew.jpg" alt="Mountain Dew">
+        <h3>Mountain Dew</h3>
+        <button class="order-btn-item" onclick="addToCart('Mountain Dew')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="DRINKS/SOFTDRINKS/7 up canned.png" alt="7 UP">
+        <h3>7 UP</h3>
+        <button class="order-btn-item" onclick="addToCart('7 UP')">Order</button>
+      </div>
+    </div>
+
+    <!-- Coffee -->
+    <h2>Coffee</h2>
+    <h3>Hot Coffee</h3>
+    <div class="category-grid">
+      <div class="category-card bordered">
+        <img src="COFFEE/HOT COFFEE/expresso coffee.jpg" alt="Espresso">
+        <h3>Espresso</h3>
+        <button class="order-btn-item" onclick="addToCart('Expresso Coffee')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/HOT COFFEE/americano coffee.jpg" alt="Americano">
+        <h3>Americano</h3>
+        <button class="order-btn-item" onclick="addToCart('Americano Coffee')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/HOT COFFEE/cappucino coffe.webp" alt="Cappuccino">
+        <h3>Cappuccino</h3>
+        <button class="order-btn-item" onclick="addToCart('Cappuccino')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/HOT COFFEE/latte coffe.jpg" alt="Latte">
+        <h3>Latte</h3>
+        <button class="order-btn-item" onclick="addToCart('Latte Coffee')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/HOT COFFEE/macchiato coffe.jpg" alt="Macchiato">
+        <h3>Macchiato</h3>
+        <button class="order-btn-item" onclick="addToCart('Macchiato Coffee')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/HOT COFFEE/flat white coffee.avif" alt="Flat White">
+        <h3>Flat White</h3>
+        <button class="order-btn-item" onclick="addToCart('Flat White Coffee')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/ICED COFFEE/galao coffee.jpg" alt="Galao">
+        <h3>Galao</h3>
+        <button class="order-btn-item" onclick="addToCart('Galao Coffee')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/HOT COFFEE/cortado coffee.jpg" alt="Cortado">
+        <h3>Cortado</h3>
+        <button class="order-btn-item" onclick="addToCart('Cortado Coffee')">Order</button>
+      </div>
+    </div>
+
+    <h3>Iced Coffee</h3>
+    <div class="category-grid">
+      <div class="category-card bordered">
+        <img src="COFFEE/ICED COFFEE/iced mocha coffee.jpg" alt="Iced Mocha">
+        <h3>Iced Mocha</h3>
+        <button class="order-btn-item" onclick="addToCart('Iced Mocha Coffee')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/ICED COFFEE/iced macchiato coffee.jpg" alt="Iced Macchiato">
+        <h3>Iced Macchiato</h3>
+        <button class="order-btn-item" onclick="addToCart('Iced Macchiato Coffee')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/ICED COFFEE/iced flat coffee flavor.jpg" alt="Iced Flat White">
+        <h3>Iced Flat White</h3>
+        <button class="order-btn-item" onclick="addToCart('Iced Flat Coffee')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/ICED COFFEE/iced irish coffee.jpg" alt="Iced Irish Coffee">
+        <h3>Iced Irish Coffee</h3>
+        <button class="order-btn-item" onclick="addToCart('Iced Irish Coffee')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/ICED COFFEE/iced cappucino coffee.jpg" alt="Iced Cappuccino">
+        <h3>Iced Cappuccino</h3>
+        <button class="order-btn-item" onclick="addToCart('Iced Cappucino Coffee')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/ICED COFFEE/iced coffee americano.jpg" alt="Iced Americano">
+        <h3>Iced Americano</h3>
+        <button class="order-btn-item" onclick="addToCart('Iced Coffee Americano')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/ICED COFFEE/iced caramel coffee.jpg" alt="Iced Caramel">
+        <h3>Iced Caramel</h3>
+        <button class="order-btn-item" onclick="addToCart('Iced Caramel Coffee')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="COFFEE/ICED COFFEE/iced latte coffee.jpg" alt="Iced Latte">
+        <h3>Iced Latte</h3>
+        <button class="order-btn-item" onclick="addToCart('Iced Latte Coffee')">Order</button>
+      </div>
+    </div>
+
+    <!-- Milk Tea -->
+    <h2>Milk Tea</h2>
+    <h3>Classic Milk Tea</h3>
+    <div class="category-grid">
+      <div class="category-card bordered">
+        <img src="MILKTEA/CLASSIC MILKTEA/wintermelon milktea.jpg" alt="Wintermelon">
+        <h3>Wintermelon</h3>
+        <button class="order-btn-item" onclick="addToCart('Wintermelon')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="MILKTEA/CLASSIC MILKTEA/taro milktea.jpg" alt="Taro">
+        <h3>Taro</h3>
+        <button class="order-btn-item" onclick="addToCart('Taro')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="MILKTEA/CLASSIC MILKTEA/okinawa milktea.jpg" alt="Okinawa">
+        <h3>Okinawa</h3>
+        <button class="order-btn-item" onclick="addToCart('Okinawa')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="MILKTEA/CLASSIC MILKTEA/hokkaido milktea.jpg" alt="Hokkaido">
+        <h3>Hokkaido</h3>
+        <button class="order-btn-item" onclick="addToCart('Hokkaido')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="MILKTEA/CLASSIC MILKTEA/thai milktea.jpg" alt="Thai">
+        <h3>Thai Milk Tea</h3>
+        <button class="order-btn-item" onclick="addToCart('Thai')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="MILKTEA/CLASSIC MILKTEA/jasmine milktea.jpg" alt="Jasmine">
+        <h3>Jasmine Milk Tea</h3>
+        <button class="order-btn-item" onclick="addToCart('Jasmine')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="MILKTEA/CLASSIC MILKTEA/oolong milktea.jpg" alt="Oolong">
+        <h3>Oolong Milk Tea</h3>
+        <button class="order-btn-item" onclick="addToCart('Oolong')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="MILKTEA/FLAVORED MILKTEAS/classic black milktea.jpg" alt="Classic Black">
+        <h3>Classic Black Tea</h3>
+        <button class="order-btn-item" onclick="addToCart('Classic Black')">Order</button>
+      </div>
+    </div>
+
+    <h3>Flavored Milk Tea</h3>
+    <div class="category-grid">
+      <div class="category-card bordered">
+        <img src="MILKTEA/FLAVORED MILKTEAS/pearl milktea.jpg" alt="Pearl">
+        <h3>Pearl Milk Tea</h3>
+        <button class="order-btn-item" onclick="addToCart('Pearl')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="MILKTEA/FLAVORED MILKTEAS/brown sugar milktea.jpg" alt="Brown Sugar">
+        <h3>Brown Sugar</h3>
+        <button class="order-btn-item" onclick="addToCart('Brown Sugar')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="MILKTEA/FLAVORED MILKTEAS/matcha milktea.jpg" alt="Matcha">
+        <h3>Matcha</h3>
+        <button class="order-btn-item" onclick="addToCart('Matcha')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="MILKTEA/FLAVORED MILKTEAS/strawberry milktea..jpg" alt="Strawberry">
+        <h3>Strawberry Milk Tea</h3>
+        <button class="order-btn-item" onclick="addToCart('Strawberry')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="MILKTEA/FLAVORED MILKTEAS/chocolate milktea.jpg" alt="Chocolate">
+        <h3>Chocolate Milk Tea</h3>
+        <button class="order-btn-item" onclick="addToCart('Chocolate')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="MILKTEA/FLAVORED MILKTEAS/mango milktea.jpg" alt="Mango">
+        <h3>Mango Milk Tea</h3>
+        <button class="order-btn-item" onclick="addToCart('Mango')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <img src="MILKTEA/FLAVORED MILKTEAS/blueberry milktea.jpg" alt="Blueberry">
+        <h3>Blueberry Milk Tea</h3>
+        <button class="order-btn-item" onclick="addToCart('Blueberry')">Order</button>
+      </div>
+      <div class="category-card bordered">
+        <div class="category-card bordered"><img src="MILKTEA/FLAVORED MILKTEAS/honey milktea.jpg" alt="Honey"><h3>Honey Milk Tea</h3></div>
+        <button class="order-btn-item" onclick="addToCart('Honey')">Order</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 CZ PIZZA AND FEAST — Health is Wealth</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="zpizzapage.js"></script>
+  <script src="zburgerpage.js"></script>
+  <script src="zpastriespage.js"></script>
+  <script src="zcakes.js"></script>
+  <script src="zdrinkspage.js"></script>
+  <script src="zcoffee.js"></script>
+  <script src="zmilktea.js"></script>
+</body>
+</html>
